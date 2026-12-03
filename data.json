@@ -117,9 +117,34 @@
     "2026-11-28": "Austria features twice in today's roundup: Innsbruck's climbing hall (KI) is undergoing a major expansion and modernisation, including new ventilation systems, while in Wörgl the local climbing hall's permanent closure has been noted as a significant loss for the region's sport and leisure offerings. Meanwhile in France, a shopping centre near Paris is repositioning itself as a leisure destination, adding a climbing wall alongside padel courts and bowling as part of its retail-to-entertainment transformation.",
     "2026-11-30": "Today's limited European climbing industry news centres on Liechtenstein, where the newly opened climbing gym 'Rhiblok' in Vaduz has seen a strong start, with most of its courses selling out shortly after launch. The remaining items in today's feed—a Swiss climbing-partner listing and a French charity Téléthon event at a climbing club—did not meet the bar for gym industry relevance.",
     "2026-12-01": "Two notable European climbing gym stories today: a fatal accident case has resulted in a criminal conviction for a climbing gym operator, reported via German media but referencing a UK (Lancashire) incident, highlighting ongoing safety and liability scrutiny in the sector. Meanwhile, Austria's Wörgl climbing hall, closed since February, has been confirmed as permanently shutting down with no reopening planned. Both stories underscore the operational and legal risks facing climbing gym operators across Europe.",
-    "2026-12-02": "Light news day for the European climbing gym sector, with just one notable item: Paris's Salon de l'Escalade trade show has announced its 2027 edition, expanding its professional offering with a new PASS'PRO initiative aimed at industry trade visitors. No other European or UK gym-specific openings, closures, M&A, or labor stories were reported today."
+    "2026-12-02": "Light news day for the European climbing gym sector, with just one notable item: Paris's Salon de l'Escalade trade show has announced its 2027 edition, expanding its professional offering with a new PASS'PRO initiative aimed at industry trade visitors. No other European or UK gym-specific openings, closures, M&A, or labor stories were reported today.",
+    "2026-12-03": "Two minor European stories surfaced today: a French municipal gymnasium renovation project in Combourg (Brittany) will include a new climbing wall alongside thermal retrofitting work, and Italian outdoor magazine outdoormagazine.it covered Skylotec Outdoor's belay device lineup (Click Up, Ascent, Ginger, Flik) positioned for the indoor climbing gym season. No major openings, closures, M&A, or labor stories were reported for European or UK climbing gyms today."
   },
   "stories": [
+    {
+      "id": 348,
+      "date": "2026-12-03",
+      "title": "Climbing Wall Included in Combourg Community Gymnasium Restoration Project",
+      "summary": "A planned restoration of the communal gymnasium in Combourg, Brittany includes installation of a climbing wall alongside thermal renovation works. The project is reportedly progressing with some constraints as local authorities finalise details.",
+      "url": "https://www.ouest-france.fr/bretagne/combourg-35270/salle-descalade-renovation-thermique-le-projet-de-restauration-du-gymnase-communautaire-de-combourg-se-precise-non-sans-contrainte-27d68098-ee2f-11f1-a537-0ce2713191ee",
+      "category": "Openings",
+      "region": "France",
+      "source": "Ouest-France",
+      "source_domain": "ouest-france.fr",
+      "lang": "fr"
+    },
+    {
+      "id": 349,
+      "date": "2026-12-03",
+      "title": "Skylotec Outdoor Launches Belay Device Range for Indoor Climbing Season",
+      "summary": "German manufacturer Skylotec Outdoor has introduced a range of belay devices — Click Up, Ascent, Ginger and Flik — aimed at climbers and gyms for the winter indoor climbing season. The products were highlighted by Italian outdoor press as suited to climbers of all levels using indoor facilities.",
+      "url": "https://outdoormagazine.it/2026/12/02/click-up-ascent-ginger-e-flik-le-proposte-di-skylotec-outdoor-per-larrampicata-indoor/",
+      "category": "Industry",
+      "region": "Italy",
+      "source": "Outdoor Magazine Italia",
+      "source_domain": "outdoormagazine.it",
+      "lang": "it"
+    },
     {
       "id": 346,
       "date": "2026-12-01",
