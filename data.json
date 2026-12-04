@@ -118,9 +118,22 @@
     "2026-11-30": "Today's limited European climbing industry news centres on Liechtenstein, where the newly opened climbing gym 'Rhiblok' in Vaduz has seen a strong start, with most of its courses selling out shortly after launch. The remaining items in today's feed—a Swiss climbing-partner listing and a French charity Téléthon event at a climbing club—did not meet the bar for gym industry relevance.",
     "2026-12-01": "Two notable European climbing gym stories today: a fatal accident case has resulted in a criminal conviction for a climbing gym operator, reported via German media but referencing a UK (Lancashire) incident, highlighting ongoing safety and liability scrutiny in the sector. Meanwhile, Austria's Wörgl climbing hall, closed since February, has been confirmed as permanently shutting down with no reopening planned. Both stories underscore the operational and legal risks facing climbing gym operators across Europe.",
     "2026-12-02": "Light news day for the European climbing gym sector, with just one notable item: Paris's Salon de l'Escalade trade show has announced its 2027 edition, expanding its professional offering with a new PASS'PRO initiative aimed at industry trade visitors. No other European or UK gym-specific openings, closures, M&A, or labor stories were reported today.",
-    "2026-12-03": "Two minor European stories surfaced today: a French municipal gymnasium renovation project in Combourg (Brittany) will include a new climbing wall alongside thermal retrofitting work, and Italian outdoor magazine outdoormagazine.it covered Skylotec Outdoor's belay device lineup (Click Up, Ascent, Ginger, Flik) positioned for the indoor climbing gym season. No major openings, closures, M&A, or labor stories were reported for European or UK climbing gyms today."
+    "2026-12-03": "Two minor European stories surfaced today: a French municipal gymnasium renovation project in Combourg (Brittany) will include a new climbing wall alongside thermal retrofitting work, and Italian outdoor magazine outdoormagazine.it covered Skylotec Outdoor's belay device lineup (Click Up, Ascent, Ginger, Flik) positioned for the indoor climbing gym season. No major openings, closures, M&A, or labor stories were reported for European or UK climbing gyms today.",
+    "2026-12-04": "A notable gym opening in France highlights continued expansion in the multisport leisure space, with padel and climbing facility operator Impact Stadium launching its third club in Cholet, featuring an Arkose climbing wall. No other qualifying European or UK climbing gym industry stories were identified today."
   },
   "stories": [
+    {
+      "id": 350,
+      "date": "2026-12-04",
+      "title": "Padel and Climbing: Impact Stadium Opens Third Club in Cholet",
+      "summary": "Impact Stadium has opened its third multisport club in Cholet, France, featuring an Arkose-branded climbing wall alongside padel courts. The facility will also offer yoga and Pilates starting in January 2027, as part of a broader multisport leisure offering.",
+      "url": "https://padelmagazine.fr/padel-et-escalade-impact-stadium-ouvre-son-troisieme-club-a-cholet/",
+      "category": "Openings",
+      "region": "France",
+      "source": "Padel Magazine",
+      "source_domain": "padelmagazine.fr",
+      "lang": "fr"
+    },
     {
       "id": 348,
       "date": "2026-12-03",
