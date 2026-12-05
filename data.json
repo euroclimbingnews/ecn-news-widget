@@ -119,9 +119,22 @@
     "2026-12-01": "Two notable European climbing gym stories today: a fatal accident case has resulted in a criminal conviction for a climbing gym operator, reported via German media but referencing a UK (Lancashire) incident, highlighting ongoing safety and liability scrutiny in the sector. Meanwhile, Austria's Wörgl climbing hall, closed since February, has been confirmed as permanently shutting down with no reopening planned. Both stories underscore the operational and legal risks facing climbing gym operators across Europe.",
     "2026-12-02": "Light news day for the European climbing gym sector, with just one notable item: Paris's Salon de l'Escalade trade show has announced its 2027 edition, expanding its professional offering with a new PASS'PRO initiative aimed at industry trade visitors. No other European or UK gym-specific openings, closures, M&A, or labor stories were reported today.",
     "2026-12-03": "Two minor European stories surfaced today: a French municipal gymnasium renovation project in Combourg (Brittany) will include a new climbing wall alongside thermal retrofitting work, and Italian outdoor magazine outdoormagazine.it covered Skylotec Outdoor's belay device lineup (Click Up, Ascent, Ginger, Flik) positioned for the indoor climbing gym season. No major openings, closures, M&A, or labor stories were reported for European or UK climbing gyms today.",
-    "2026-12-04": "A notable gym opening in France highlights continued expansion in the multisport leisure space, with padel and climbing facility operator Impact Stadium launching its third club in Cholet, featuring an Arkose climbing wall. No other qualifying European or UK climbing gym industry stories were identified today."
+    "2026-12-04": "A notable gym opening in France highlights continued expansion in the multisport leisure space, with padel and climbing facility operator Impact Stadium launching its third club in Cholet, featuring an Arkose climbing wall. No other qualifying European or UK climbing gym industry stories were identified today.",
+    "2026-12-05": "Today's only notable story comes from Germany, where the German Alpine Club (DAV) is evaluating converting a former industrial building in Weiden into a new climbing gym, which would add to the town's existing two bouldering facilities. No other substantive European climbing gym industry news was identified from today's feed."
   },
   "stories": [
+    {
+      "id": 351,
+      "date": "2026-12-05",
+      "title": "New Climbing Gym Planned for Weiden: DAV Reviews Conversion of Former Eisen-Kreiner Building",
+      "summary": "The German Alpine Club (DAV) is examining plans to convert the former Eisen-Kreiner building in Weiden, Bavaria, into a new climbing gym. The town already has two bouldering halls, and this potential addition would further establish Weiden as a climbing destination in the region.",
+      "url": "https://www.onetz.de/oberpfalz/weiden-oberpfalz/neue-kletterhalle-fuer-weiden-dav-prueft-umbau-ehemaligen-eisen-kreiner-gebaeudes-id5584089.html",
+      "category": "Openings",
+      "region": "Germany",
+      "source": "onetz.de",
+      "source_domain": "onetz.de",
+      "lang": "de"
+    },
     {
       "id": 350,
       "date": "2026-12-04",
