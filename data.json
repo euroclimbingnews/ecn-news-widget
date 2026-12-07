@@ -121,9 +121,22 @@
     "2026-12-03": "Two minor European stories surfaced today: a French municipal gymnasium renovation project in Combourg (Brittany) will include a new climbing wall alongside thermal retrofitting work, and Italian outdoor magazine outdoormagazine.it covered Skylotec Outdoor's belay device lineup (Click Up, Ascent, Ginger, Flik) positioned for the indoor climbing gym season. No major openings, closures, M&A, or labor stories were reported for European or UK climbing gyms today.",
     "2026-12-04": "A notable gym opening in France highlights continued expansion in the multisport leisure space, with padel and climbing facility operator Impact Stadium launching its third club in Cholet, featuring an Arkose climbing wall. No other qualifying European or UK climbing gym industry stories were identified today.",
     "2026-12-05": "Today's only notable story comes from Germany, where the German Alpine Club (DAV) is evaluating converting a former industrial building in Weiden into a new climbing gym, which would add to the town's existing two bouldering facilities. No other substantive European climbing gym industry news was identified from today's feed.",
-    "2026-12-06": "A single development story emerged from Germany today: the German Alpine Club (DAV) is exploring plans to convert a former industrial building in Weiden into a new climbing gym, following the success of an existing bouldering facility in the town. No other qualifying European gym industry news was identified in today's feed."
+    "2026-12-06": "A single development story emerged from Germany today: the German Alpine Club (DAV) is exploring plans to convert a former industrial building in Weiden into a new climbing gym, following the success of an existing bouldering facility in the town. No other qualifying European gym industry news was identified in today's feed.",
+    "2026-12-07": "A brief industry note from Austria: the Kletterhalle Graz is set to reopen, according to a roundup of business news in Graz. No other qualifying European climbing gym industry stories were found in today's feed."
   },
   "stories": [
+    {
+      "id": 352,
+      "date": "2026-12-07",
+      "title": "Graz Climbing Gym Set to Reopen",
+      "summary": "A business news roundup for Graz, Austria notes that the city's climbing gym (Kletterhalle Graz) is preparing for its reopening. The piece also mentions other local business openings, including a new dance studio and a sustainable toy pop-up store.",
+      "url": "https://grazer.at/story/de/neuigkeiten-aus-der-geschaeftswelt-graz-erhaelt-gmRCZoSR/",
+      "category": "Openings",
+      "region": "Austria",
+      "source": "grazer.at",
+      "source_domain": "grazer.at",
+      "lang": "de"
+    },
     {
       "id": 351,
       "date": "2026-12-05",
