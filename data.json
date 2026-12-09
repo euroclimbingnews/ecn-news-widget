@@ -123,9 +123,22 @@
     "2026-12-05": "Today's only notable story comes from Germany, where the German Alpine Club (DAV) is evaluating converting a former industrial building in Weiden into a new climbing gym, which would add to the town's existing two bouldering facilities. No other substantive European climbing gym industry news was identified from today's feed.",
     "2026-12-06": "A single development story emerged from Germany today: the German Alpine Club (DAV) is exploring plans to convert a former industrial building in Weiden into a new climbing gym, following the success of an existing bouldering facility in the town. No other qualifying European gym industry news was identified in today's feed.",
     "2026-12-07": "A brief industry note from Austria: the Kletterhalle Graz is set to reopen, according to a roundup of business news in Graz. No other qualifying European climbing gym industry stories were found in today's feed.",
-    "2026-12-08": "A light story from France highlights the growing use of climbing gyms as venues for corporate team-building and Christmas events, reflecting a diversification of revenue streams for operators beyond standard memberships. No other significant European climbing gym industry news was reported today; several German outlets covered an indoor climbing accident in Rieden am Forggensee, but these were incident reports rather than business-relevant stories."
+    "2026-12-08": "A light story from France highlights the growing use of climbing gyms as venues for corporate team-building and Christmas events, reflecting a diversification of revenue streams for operators beyond standard memberships. No other significant European climbing gym industry news was reported today; several German outlets covered an indoor climbing accident in Rieden am Forggensee, but these were incident reports rather than business-relevant stories.",
+    "2026-12-09": "A notable story today comes from Geneva, Switzerland, where Pan Structure, an underground bouldering gym with roots in a squat, is reportedly facing financial difficulties after relocating to an industrial zone. No other qualifying European or UK climbing gym industry stories were found among today's feeds; several items concerned a new climbing wall in Damascus, Syria, and a children's course listing in Austria, both of which fall outside our coverage scope."
   },
   "stories": [
+    {
+      "id": 354,
+      "date": "2026-12-09",
+      "title": "Pan Structure: Geneva's Underground Bouldering Gym Faces Crisis",
+      "summary": "Pan Structure, a bouldering gym in Geneva that began life in a squat before relocating to an industrial zone, is reportedly struggling financially according to French climbing outlet Vertige Media. The piece examines the gym's origins as a grassroots, community-run space and the challenges it now faces to stay afloat.",
+      "url": "https://www.vertigemedia.fr/structure-pan-salle-bloc-geneve-fermee",
+      "category": "Closures",
+      "region": "Switzerland",
+      "source": "Vertige Media",
+      "source_domain": "vertigemedia.fr",
+      "lang": "fr"
+    },
     {
       "id": 353,
       "date": "2026-12-08",
