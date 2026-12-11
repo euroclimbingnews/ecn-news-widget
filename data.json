@@ -125,9 +125,58 @@
     "2026-12-07": "A brief industry note from Austria: the Kletterhalle Graz is set to reopen, according to a roundup of business news in Graz. No other qualifying European climbing gym industry stories were found in today's feed.",
     "2026-12-08": "A light story from France highlights the growing use of climbing gyms as venues for corporate team-building and Christmas events, reflecting a diversification of revenue streams for operators beyond standard memberships. No other significant European climbing gym industry news was reported today; several German outlets covered an indoor climbing accident in Rieden am Forggensee, but these were incident reports rather than business-relevant stories.",
     "2026-12-09": "A notable story today comes from Geneva, Switzerland, where Pan Structure, an underground bouldering gym with roots in a squat, is reportedly facing financial difficulties after relocating to an industrial zone. No other qualifying European or UK climbing gym industry stories were found among today's feeds; several items concerned a new climbing wall in Damascus, Syria, and a children's course listing in Austria, both of which fall outside our coverage scope.",
-    "2026-12-10": "Today's only industry-relevant story comes from France, where climbing gym chain Climbing District is attempting to recover through a court-supervised restructuring process (redressement judiciaire). The report also touches on struggles at Geneva's Pan Structure, one of Switzerland's oldest bouldering gyms, which is fighting to reopen without losing its underground character. No other qualifying European gym industry news was found in today's feed."
+    "2026-12-10": "Today's only industry-relevant story comes from France, where climbing gym chain Climbing District is attempting to recover through a court-supervised restructuring process (redressement judiciaire). The report also touches on struggles at Geneva's Pan Structure, one of Switzerland's oldest bouldering gyms, which is fighting to reopen without losing its underground character. No other qualifying European gym industry news was found in today's feed.",
+    "2026-12-11": "Austria sees steady climbing gym activity today: Salzburg's city council confirmed increased public funding for local sports clubs including its climbing hall, while Graz's new climbing centre in the former City Adventure Center is racing to open before Christmas. Kletterhalle Salzburg also began installing a new bouldering mat with specialist contractor Bloc-Matting. In France, a feature on Woodrock highlights financial struggles facing a niche workshop producing wooden climbing training beams, underscoring cost pressures in the supplier segment of the industry."
   },
   "stories": [
+    {
+      "id": 356,
+      "date": "2026-12-11",
+      "title": "More Funding for Climbing, Football and Cycling in Salzburg",
+      "summary": "Salzburg will distribute a total of €155,000 in sports funding next year. Recipients include the Kletterhalle Salzburg sports club, alongside football and cycling organisations.",
+      "url": "https://salzburg.orf.at/stories/3383096/",
+      "category": "Industry",
+      "region": "Austria",
+      "source": "salzburg.ORF.at",
+      "source_domain": "salzburg.orf.at",
+      "lang": "de"
+    },
+    {
+      "id": 357,
+      "date": "2026-12-11",
+      "title": "Graz Climbing Gym Aims to Open Before Christmas",
+      "summary": "Renovation work on the former City Adventure Center in Graz is entering its final stages as developers push to open the new climbing gym before Christmas. The facility will cater to both recreational climbers and competitive athletes.",
+      "url": "https://www.kleinezeitung.at/artikel/41536295/kletterhalle-graz-peilt-eroeffnung-noch-vor-weihnachten-an",
+      "category": "Openings",
+      "region": "Austria",
+      "source": "Kleine Zeitung",
+      "source_domain": "kleinezeitung.at",
+      "lang": "de"
+    },
+    {
+      "id": 358,
+      "date": "2026-12-11",
+      "title": "New Bouldering Mat Installed at Kletterhalle Salzburg",
+      "summary": "A short video documents day one of installation work for a new bouldering mat at Kletterhalle Salzburg. The flooring is being laid by specialist contractor Bloc-Matting as part of a facility upgrade.",
+      "url": "https://www.youtube.com/shorts/TnTR5sAcdJY",
+      "category": "Industry",
+      "region": "Austria",
+      "source": "YouTube / Kletterhalle Salzburg",
+      "source_domain": "youtube.com",
+      "lang": "de"
+    },
+    {
+      "id": 359,
+      "date": "2026-12-11",
+      "title": "Woodrock: A Struggling Climbing Training-Beam Workshop",
+      "summary": "A feature from Vertige Media profiles Woodrock, a French workshop producing wooden climbing training beams, which is facing serious financial difficulties. The piece highlights the precarious economics of small-scale climbing equipment manufacturing in France.",
+      "url": "https://www.vertigemedia.fr/woodrock-poutres-escalade-vercors",
+      "category": "Industry",
+      "region": "France",
+      "source": "Vertige Media",
+      "source_domain": "vertigemedia.fr",
+      "lang": "fr"
+    },
     {
       "id": 355,
       "date": "2026-12-10",
