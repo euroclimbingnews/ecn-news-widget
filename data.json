@@ -126,9 +126,34 @@
     "2026-12-08": "A light story from France highlights the growing use of climbing gyms as venues for corporate team-building and Christmas events, reflecting a diversification of revenue streams for operators beyond standard memberships. No other significant European climbing gym industry news was reported today; several German outlets covered an indoor climbing accident in Rieden am Forggensee, but these were incident reports rather than business-relevant stories.",
     "2026-12-09": "A notable story today comes from Geneva, Switzerland, where Pan Structure, an underground bouldering gym with roots in a squat, is reportedly facing financial difficulties after relocating to an industrial zone. No other qualifying European or UK climbing gym industry stories were found among today's feeds; several items concerned a new climbing wall in Damascus, Syria, and a children's course listing in Austria, both of which fall outside our coverage scope.",
     "2026-12-10": "Today's only industry-relevant story comes from France, where climbing gym chain Climbing District is attempting to recover through a court-supervised restructuring process (redressement judiciaire). The report also touches on struggles at Geneva's Pan Structure, one of Switzerland's oldest bouldering gyms, which is fighting to reopen without losing its underground character. No other qualifying European gym industry news was found in today's feed.",
-    "2026-12-11": "Austria sees steady climbing gym activity today: Salzburg's city council confirmed increased public funding for local sports clubs including its climbing hall, while Graz's new climbing centre in the former City Adventure Center is racing to open before Christmas. Kletterhalle Salzburg also began installing a new bouldering mat with specialist contractor Bloc-Matting. In France, a feature on Woodrock highlights financial struggles facing a niche workshop producing wooden climbing training beams, underscoring cost pressures in the supplier segment of the industry."
+    "2026-12-11": "Austria sees steady climbing gym activity today: Salzburg's city council confirmed increased public funding for local sports clubs including its climbing hall, while Graz's new climbing centre in the former City Adventure Center is racing to open before Christmas. Kletterhalle Salzburg also began installing a new bouldering mat with specialist contractor Bloc-Matting. In France, a feature on Woodrock highlights financial struggles facing a niche workshop producing wooden climbing training beams, underscoring cost pressures in the supplier segment of the industry.",
+    "2026-12-13": "Today's European climbing gym industry news features a mix of technology and infrastructure stories. In Germany, a new AI chatbot tool is being marketed to climbing gym and club operators to handle routine visitor inquiries around the clock, potentially easing staff workload. Meanwhile in Vienna, results have been announced for a design competition covering a new administration and amenities building to serve the Naturfreunde climbing hall and FC Stadlau sports club, signalling continued investment in climbing facility infrastructure in Austria."
   },
   "stories": [
+    {
+      "id": 360,
+      "date": "2026-12-13",
+      "title": "AI Chatbot for Climbing Gyms: Answering Visitor Questions Around the Clock",
+      "summary": "A German-language YouTube video showcases an AI-powered chatbot built for climbing gyms and clubs, designed to automatically handle routine visitor questions at any time of day. The tool targets gym operators and club managers seeking to reduce staff workload on customer service inquiries.",
+      "url": "https://www.youtube.com/watch?v=MzdIXD4ita0",
+      "category": "Industry",
+      "region": "Germany",
+      "source": "YouTube",
+      "source_domain": "youtube.com",
+      "lang": "de"
+    },
+    {
+      "id": 361,
+      "date": "2026-12-13",
+      "title": "Design Competition Results Announced for New Administration Building at Naturfreunde Climbing Hall Vienna",
+      "summary": "Austrian architecture platform Competitionline has published the results of a design competition for a new administration and functional building serving the Naturfreunde climbing hall in Vienna alongside FC Stadlau sports club. The project includes provisions for local construction supervision as the facility moves toward development.",
+      "url": "https://www.competitionline.com/de/news/ergebnisse/wettbewerbsergebnis-sport-und-freizeit-673840.html",
+      "category": "Openings",
+      "region": "Austria",
+      "source": "Competitionline",
+      "source_domain": "competitionline.com",
+      "lang": "de"
+    },
     {
       "id": 356,
       "date": "2026-12-11",
