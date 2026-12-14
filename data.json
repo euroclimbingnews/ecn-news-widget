@@ -127,9 +127,22 @@
     "2026-12-09": "A notable story today comes from Geneva, Switzerland, where Pan Structure, an underground bouldering gym with roots in a squat, is reportedly facing financial difficulties after relocating to an industrial zone. No other qualifying European or UK climbing gym industry stories were found among today's feeds; several items concerned a new climbing wall in Damascus, Syria, and a children's course listing in Austria, both of which fall outside our coverage scope.",
     "2026-12-10": "Today's only industry-relevant story comes from France, where climbing gym chain Climbing District is attempting to recover through a court-supervised restructuring process (redressement judiciaire). The report also touches on struggles at Geneva's Pan Structure, one of Switzerland's oldest bouldering gyms, which is fighting to reopen without losing its underground character. No other qualifying European gym industry news was found in today's feed.",
     "2026-12-11": "Austria sees steady climbing gym activity today: Salzburg's city council confirmed increased public funding for local sports clubs including its climbing hall, while Graz's new climbing centre in the former City Adventure Center is racing to open before Christmas. Kletterhalle Salzburg also began installing a new bouldering mat with specialist contractor Bloc-Matting. In France, a feature on Woodrock highlights financial struggles facing a niche workshop producing wooden climbing training beams, underscoring cost pressures in the supplier segment of the industry.",
-    "2026-12-13": "Today's European climbing gym industry news features a mix of technology and infrastructure stories. In Germany, a new AI chatbot tool is being marketed to climbing gym and club operators to handle routine visitor inquiries around the clock, potentially easing staff workload. Meanwhile in Vienna, results have been announced for a design competition covering a new administration and amenities building to serve the Naturfreunde climbing hall and FC Stadlau sports club, signalling continued investment in climbing facility infrastructure in Austria."
+    "2026-12-13": "Today's European climbing gym industry news features a mix of technology and infrastructure stories. In Germany, a new AI chatbot tool is being marketed to climbing gym and club operators to handle routine visitor inquiries around the clock, potentially easing staff workload. Meanwhile in Vienna, results have been announced for a design competition covering a new administration and amenities building to serve the Naturfreunde climbing hall and FC Stadlau sports club, signalling continued investment in climbing facility infrastructure in Austria.",
+    "2026-12-14": "A notable gym opening story comes from Austria today, where an entrepreneur has converted a church in Innsbruck into a dual-use space for bouldering and worship, representing a significant €2.8 million investment. No other qualifying European or UK climbing gym industry stories were found among today's feeds; the remaining items were consumer climbing-partner listings and event announcements rather than business news."
   },
   "stories": [
+    {
+      "id": 362,
+      "date": "2026-12-14",
+      "title": "Innsbruck Church Doubles as Bouldering Gym",
+      "summary": "The Petrus Canisius church in Innsbruck now hosts both religious services and bouldering sessions after entrepreneur Guntram Mattle invested €2.8 million to convert part of the building. The project combines a functioning church with a climbing gym under one roof, a notable adaptive-reuse case for the Austrian climbing industry.",
+      "url": "https://www.vol.at/bouldern-und-beten-diese-kirche-ist-auch-eine-kletterhalle/11662394",
+      "category": "Openings",
+      "region": "Austria",
+      "source": "VOL.AT",
+      "source_domain": "vol.at",
+      "lang": "de"
+    },
     {
       "id": 360,
       "date": "2026-12-13",
