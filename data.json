@@ -129,9 +129,21 @@
     "2026-12-11": "Austria sees steady climbing gym activity today: Salzburg's city council confirmed increased public funding for local sports clubs including its climbing hall, while Graz's new climbing centre in the former City Adventure Center is racing to open before Christmas. Kletterhalle Salzburg also began installing a new bouldering mat with specialist contractor Bloc-Matting. In France, a feature on Woodrock highlights financial struggles facing a niche workshop producing wooden climbing training beams, underscoring cost pressures in the supplier segment of the industry.",
     "2026-12-13": "Today's European climbing gym industry news features a mix of technology and infrastructure stories. In Germany, a new AI chatbot tool is being marketed to climbing gym and club operators to handle routine visitor inquiries around the clock, potentially easing staff workload. Meanwhile in Vienna, results have been announced for a design competition covering a new administration and amenities building to serve the Naturfreunde climbing hall and FC Stadlau sports club, signalling continued investment in climbing facility infrastructure in Austria.",
     "2026-12-14": "A notable gym opening story comes from Austria today, where an entrepreneur has converted a church in Innsbruck into a dual-use space for bouldering and worship, representing a significant €2.8 million investment. No other qualifying European or UK climbing gym industry stories were found among today's feeds; the remaining items were consumer climbing-partner listings and event announcements rather than business news.",
-    "2026-12-15": "Today's European gym industry news is light, with two small refurbishment and expansion stories. In France, Hapik co-founder is pushing a franchise model to expand the playful/ludic climbing gym concept across more cities. Meanwhile in Spain's Basque Country, the Barrika town council has begun renovation works on its municipal climbing wall near the pelota court."
+    "2026-12-15": "Today's European gym industry news is light, with two small refurbishment and expansion stories. In France, Hapik co-founder is pushing a franchise model to expand the playful/ludic climbing gym concept across more cities. Meanwhile in Spain's Basque Country, the Barrika town council has begun renovation works on its municipal climbing wall near the pelota court.",
+    "2026-12-17": "A new all-LED bouldering gym, Mega Bouldering, is set to open in Berlin on 18 December, featuring a custom climbing app and digital route library. The rest of today's coverage is dominated by outdoor climbing ascents and athlete news, which fall outside ECN's industry scope."
   },
   "stories": [
+    {
+      "id": 365,
+      "date": "2026-12-17",
+      "title": "All-LED Bouldering Gym Opening in Berlin",
+      "summary": "Mega Bouldering, an all-LED bouldering gym in Berlin, is expected to open on 18 December, featuring a custom climbing app and digital library of climbs. Founder Fabian Ludwig, who has founded three other unaffiliated gyms in Germany, owns the facility together with his wife, Leonie.",
+      "url": "https://climbingbusinessjournal.com/all-led-bouldering-gym-opening-in-berlin/",
+      "category": "Openings",
+      "region": "Germany",
+      "source": "Climbing Business Journal",
+      "source_domain": "climbingbusinessjournal.com"
+    },
     {
       "id": 363,
       "date": "2026-12-15",
