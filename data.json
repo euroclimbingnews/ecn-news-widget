@@ -130,9 +130,21 @@
     "2026-12-13": "Today's European climbing gym industry news features a mix of technology and infrastructure stories. In Germany, a new AI chatbot tool is being marketed to climbing gym and club operators to handle routine visitor inquiries around the clock, potentially easing staff workload. Meanwhile in Vienna, results have been announced for a design competition covering a new administration and amenities building to serve the Naturfreunde climbing hall and FC Stadlau sports club, signalling continued investment in climbing facility infrastructure in Austria.",
     "2026-12-14": "A notable gym opening story comes from Austria today, where an entrepreneur has converted a church in Innsbruck into a dual-use space for bouldering and worship, representing a significant €2.8 million investment. No other qualifying European or UK climbing gym industry stories were found among today's feeds; the remaining items were consumer climbing-partner listings and event announcements rather than business news.",
     "2026-12-15": "Today's European gym industry news is light, with two small refurbishment and expansion stories. In France, Hapik co-founder is pushing a franchise model to expand the playful/ludic climbing gym concept across more cities. Meanwhile in Spain's Basque Country, the Barrika town council has begun renovation works on its municipal climbing wall near the pelota court.",
-    "2026-12-17": "A new all-LED bouldering gym, Mega Bouldering, is set to open in Berlin on 18 December, featuring a custom climbing app and digital route library. The rest of today's coverage is dominated by outdoor climbing ascents and athlete news, which fall outside ECN's industry scope."
+    "2026-12-17": "A quiet day for European climbing gym news, with the main story coming out of Austria: the operator of a new bouldering gym housed in a former Innsbruck church has given a one-month update on business performance since opening in early November. No other qualifying European or UK gym industry stories were found among today's feeds."
   },
   "stories": [
+    {
+      "id": 366,
+      "date": "2026-12-17",
+      "title": "Climbing Gym in Innsbruck Church: Operator's Report After First Month",
+      "summary": "A bouldering gym opened in early November inside the former Petrus Canisius church in Innsbruck, with climbing holds installed on the walls around the altar. The operator has now given an initial assessment of how the venue has performed in its first month of trading.",
+      "url": "https://www.stol.it/artikel/chronik/kletterhalle-in-einer-innsbrucker-kirche-die-bilanz-nach-dem-ersten-monat-was-der-betreiber-sagt",
+      "category": "Openings",
+      "region": "Austria",
+      "source": "stol.it",
+      "source_domain": "stol.it",
+      "lang": "de"
+    },
     {
       "id": 365,
       "date": "2026-12-17",
