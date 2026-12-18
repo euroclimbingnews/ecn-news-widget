@@ -131,9 +131,33 @@
     "2026-12-14": "A notable gym opening story comes from Austria today, where an entrepreneur has converted a church in Innsbruck into a dual-use space for bouldering and worship, representing a significant €2.8 million investment. No other qualifying European or UK climbing gym industry stories were found among today's feeds; the remaining items were consumer climbing-partner listings and event announcements rather than business news.",
     "2026-12-15": "Today's European gym industry news is light, with two small refurbishment and expansion stories. In France, Hapik co-founder is pushing a franchise model to expand the playful/ludic climbing gym concept across more cities. Meanwhile in Spain's Basque Country, the Barrika town council has begun renovation works on its municipal climbing wall near the pelota court.",
     "2026-12-17": "A quiet day for European climbing gym news, with the main story coming out of Austria: the operator of a new bouldering gym housed in a former Innsbruck church has given a one-month update on business performance since opening in early November. No other qualifying European or UK gym industry stories were found among today's feeds.",
-    "2026-12-18": "The only relevant industry story today is a new gym opening in Berlin, Germany, where Mega Bouldering, an all-LED bouldering facility, is set to debut with a custom app and digital climb library. The remaining stories concern US coach directories, outdoor ascents, athlete news, and Olympic sport status, none of which fall within our European gym industry coverage scope."
+    "2026-12-18": "Two notable European gym developments today: a redevelopment project in Weiden, Germany, will convert the former Eisen-Kreiner building into a climbing centre split between a bouldering hall and a DAV-operated climbing hall, with planning permission now submitted. Meanwhile in France, a new climbing gym called La Conserverie opened in Nantes in early November, claiming to be the only facility in the country offering three adjustable-incline walls."
   },
   "stories": [
+    {
+      "id": 367,
+      "date": "2026-12-18",
+      "title": "Former Eisen-Kreiner Building in Weiden to Become Climbing Centre",
+      "summary": "A planning application has been submitted to convert the Eisen-Kreiner building in Weiden, Germany into a climbing centre. The plan splits the building into a bouldering hall operated by Glashaus GmbH and a climbing hall run by the German Alpine Club (DAV).",
+      "url": "https://www.onetz.de/oberpfalz/weiden-oberpfalz/eisen-kreiner-gebaeude-weiden-kletterzentrum-id5597269.html",
+      "category": "Openings",
+      "region": "Germany",
+      "source": "Onetz",
+      "source_domain": "onetz.de",
+      "lang": "de"
+    },
+    {
+      "id": 368,
+      "date": "2026-12-18",
+      "title": "New Climbing Gym Opens in Nantes, Claims to Be Only One in France with Three Adjustable Walls",
+      "summary": "La Conserverie, a new climbing gym, opened near the centre of Nantes in early November 2026. According to its director, it is the second facility run by the same partners and the only gym in France to offer three inclinable/adjustable climbing walls.",
+      "url": "https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/une-nouvelle-salle-descalade-a-ouvert-a-nantes-et-elle-est-la-seule-de-france-a-proposer-trois-murs-inclinables-selon-son-directeur-79584744-f924-11f1-8d3c-6c4c1e8f88a2",
+      "category": "Openings",
+      "region": "France",
+      "source": "Ouest-France",
+      "source_domain": "ouest-france.fr",
+      "lang": "fr"
+    },
     {
       "id": 366,
       "date": "2026-12-17",
