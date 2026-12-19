@@ -131,9 +131,32 @@
     "2026-12-14": "A notable gym opening story comes from Austria today, where an entrepreneur has converted a church in Innsbruck into a dual-use space for bouldering and worship, representing a significant €2.8 million investment. No other qualifying European or UK climbing gym industry stories were found among today's feeds; the remaining items were consumer climbing-partner listings and event announcements rather than business news.",
     "2026-12-15": "Today's European gym industry news is light, with two small refurbishment and expansion stories. In France, Hapik co-founder is pushing a franchise model to expand the playful/ludic climbing gym concept across more cities. Meanwhile in Spain's Basque Country, the Barrika town council has begun renovation works on its municipal climbing wall near the pelota court.",
     "2026-12-17": "A quiet day for European climbing gym news, with the main story coming out of Austria: the operator of a new bouldering gym housed in a former Innsbruck church has given a one-month update on business performance since opening in early November. No other qualifying European or UK gym industry stories were found among today's feeds.",
-    "2026-12-18": "Two notable European gym developments today: a redevelopment project in Weiden, Germany, will convert the former Eisen-Kreiner building into a climbing centre split between a bouldering hall and a DAV-operated climbing hall, with planning permission now submitted. Meanwhile in France, a new climbing gym called La Conserverie opened in Nantes in early November, claiming to be the only facility in the country offering three adjustable-incline walls."
+    "2026-12-18": "Two notable European gym developments today: a redevelopment project in Weiden, Germany, will convert the former Eisen-Kreiner building into a climbing centre split between a bouldering hall and a DAV-operated climbing hall, with planning permission now submitted. Meanwhile in France, a new climbing gym called La Conserverie opened in Nantes in early November, claiming to be the only facility in the country offering three adjustable-incline walls.",
+    "2026-12-19": "Today's limited European gym industry news centers on supplier and leadership stories out of France. Artline, the French climbing holds manufacturer, has achieved Platinum status certification from World Climbing for the 2027-2028 season, recognising its routesetting hardware quality. Meanwhile, Arkose co-founder and CEO Grégoire de Belmont discussed the French chain's growth to 47 gyms—now the largest climbing gym operator in the world—in a CBJ podcast interview. All other stories in today's feed concerned US-based gyms, events, or outdoor climbing/athlete news outside the scope of European gym industry coverage."
   },
   "stories": [
+    {
+      "id": 369,
+      "date": "2026-12-19",
+      "title": "Artline Achieves Platinum Status from World Climbing",
+      "summary": "French climbing holds manufacturer Artline has been awarded Platinum status, the highest level of international recognition from the World Climbing federation, for the 2027-2028 season. The certification evaluates routesetting hardware on material quality, product diversity, and technical sophistication, capping over 15 years of product development by the company.",
+      "url": "https://climbingbusinessjournal.com/artline-achieves-platinum-status/",
+      "category": "Industry",
+      "region": "France",
+      "source": "Climbing Business Journal",
+      "source_domain": "climbingbusinessjournal.com"
+    },
+    {
+      "id": 370,
+      "date": "2026-12-19",
+      "title": "47 Gyms and Counting: CBJ Podcast with Arkose CEO Grégoire de Belmont",
+      "summary": "Grégoire de Belmont, co-founder and CEO of French climbing gym chain Arkose, discusses the company's growth to 47 locations—making it the largest climbing gym operator in the world—in a new CBJ podcast episode. De Belmont, who began building gyms with industry partners in 2013, shares insights on the chain's expansion strategy.",
+      "url": "https://climbingbusinessjournal.com/47-gyms-and-counting-cbj-podcast-with-gregoire-de-belmont/",
+      "category": "Industry",
+      "region": "France",
+      "source": "Climbing Business Journal",
+      "source_domain": "climbingbusinessjournal.com"
+    },
     {
       "id": 367,
       "date": "2026-12-18",
