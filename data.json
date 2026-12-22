@@ -134,9 +134,34 @@
     "2026-12-18": "Two notable European gym developments today: a redevelopment project in Weiden, Germany, will convert the former Eisen-Kreiner building into a climbing centre split between a bouldering hall and a DAV-operated climbing hall, with planning permission now submitted. Meanwhile in France, a new climbing gym called La Conserverie opened in Nantes in early November, claiming to be the only facility in the country offering three adjustable-incline walls.",
     "2026-12-19": "Today's limited European gym industry news centers on supplier and leadership stories out of France. Artline, the French climbing holds manufacturer, has achieved Platinum status certification from World Climbing for the 2027-2028 season, recognising its routesetting hardware quality. Meanwhile, Arkose co-founder and CEO Grégoire de Belmont discussed the French chain's growth to 47 gyms—now the largest climbing gym operator in the world—in a CBJ podcast interview. All other stories in today's feed concerned US-based gyms, events, or outdoor climbing/athlete news outside the scope of European gym industry coverage.",
     "2026-12-20": "Two minor infrastructure stories from the German and French gym scenes today. In Hannover, a new sports campus extension has opened featuring what is billed as the region's largest climbing hall, alongside fitness and multi-sport facilities for Leibniz University. Meanwhile in France, a long-running intercommunal climbing gym has refreshed its safety mats as part of a maintenance upgrade. No major M&A, labor, or closure news was reported for the European gym sector today.",
-    "2026-12-21": "A brief industry update today: a French municipal climbing gym has refreshed its safety flooring with new crash mats, a minor but notable facility upgrade for the decade-old venue. No other significant European climbing gym business stories were reported."
+    "2026-12-21": "A brief industry update today: a French municipal climbing gym has refreshed its safety flooring with new crash mats, a minor but notable facility upgrade for the decade-old venue. No other significant European climbing gym business stories were reported.",
+    "2026-12-22": "Two European gym stories surfaced today: Austria's Graz is set to reopen its renovated Idlhofgasse climbing hall on December 24 as a festive gift to local climbers, while French outlet Vertige Media examines gear brand La Sportiva's growing engagement with the indoor gym market, touching on Geneva's Pan Structure underground gym and recent controversy at the Arkose chain. No major M&A, labor, or closure news was reported in the European climbing gym sector today."
   },
   "stories": [
+    {
+      "id": 373,
+      "date": "2026-12-22",
+      "title": "New Graz Climbing Gym to Reopen December 24",
+      "summary": "The climbing hall on Idlhofgasse in Graz, Austria, will reopen on December 24 following a major renovation completed during the winter break. The reopening is being framed as a Christmas gift for local climbing enthusiasts.",
+      "url": "https://www.kleinezeitung.at/artikel/41570584/neue-kletterhalle-graz-sperrt-am-24-dezember-auf",
+      "category": "Openings",
+      "region": "Austria",
+      "source": "Kleine Zeitung",
+      "source_domain": "kleinezeitung.at",
+      "lang": "de"
+    },
+    {
+      "id": 374,
+      "date": "2026-12-22",
+      "title": "La Sportiva: 'Nothing But Mountain' Meets the Gym Era",
+      "summary": "Vertige Media explores how outdoor gear brand La Sportiva is adapting its 'Nothing But Mountain' positioning amid the rise of indoor climbing gyms in Europe. The piece references Geneva's underground Pan Structure climbing gym and recent client controversy at the Arkose chain.",
+      "url": "https://www.vertigemedia.fr/la-sportiva-nothing-but-mountain",
+      "category": "Industry",
+      "region": "Europe",
+      "source": "Vertige Media",
+      "source_domain": "vertigemedia.fr",
+      "lang": "fr"
+    },
     {
       "id": 371,
       "date": "2026-12-20",
