@@ -135,9 +135,70 @@
     "2026-12-19": "Today's limited European gym industry news centers on supplier and leadership stories out of France. Artline, the French climbing holds manufacturer, has achieved Platinum status certification from World Climbing for the 2027-2028 season, recognising its routesetting hardware quality. Meanwhile, Arkose co-founder and CEO Grégoire de Belmont discussed the French chain's growth to 47 gyms—now the largest climbing gym operator in the world—in a CBJ podcast interview. All other stories in today's feed concerned US-based gyms, events, or outdoor climbing/athlete news outside the scope of European gym industry coverage.",
     "2026-12-20": "Two minor infrastructure stories from the German and French gym scenes today. In Hannover, a new sports campus extension has opened featuring what is billed as the region's largest climbing hall, alongside fitness and multi-sport facilities for Leibniz University. Meanwhile in France, a long-running intercommunal climbing gym has refreshed its safety mats as part of a maintenance upgrade. No major M&A, labor, or closure news was reported for the European gym sector today.",
     "2026-12-21": "A brief industry update today: a French municipal climbing gym has refreshed its safety flooring with new crash mats, a minor but notable facility upgrade for the decade-old venue. No other significant European climbing gym business stories were reported.",
-    "2026-12-22": "Two European gym stories surfaced today: Austria's Graz is set to reopen its renovated Idlhofgasse climbing hall on December 24 as a festive gift to local climbers, while French outlet Vertige Media examines gear brand La Sportiva's growing engagement with the indoor gym market, touching on Geneva's Pan Structure underground gym and recent controversy at the Arkose chain. No major M&A, labor, or closure news was reported in the European climbing gym sector today."
+    "2026-12-22": "Two European gym stories surfaced today: Austria's Graz is set to reopen its renovated Idlhofgasse climbing hall on December 24 as a festive gift to local climbers, while French outlet Vertige Media examines gear brand La Sportiva's growing engagement with the indoor gym market, touching on Geneva's Pan Structure underground gym and recent controversy at the Arkose chain. No major M&A, labor, or closure news was reported in the European climbing gym sector today.",
+    "2026-12-23": "Several European climbing gym openings and reopenings made headlines today. Austria sees Graz's former City Adventure Center reopen under new ownership as Kletterhalle Graz, timed for Christmas Eve. France continues its boulder gym boom with new facilities opening in Nantes and Auxerre (the latter combining climbing with padel and five-a-side football), plus a feature on a successful departmental-level climbing gym in the Basque Country. Meanwhile in Germany, an investor has unveiled plans for a major new bouldering hall at the historic Schalthaus 101 site in Dortmund's Phoenix West district."
   },
   "stories": [
+    {
+      "id": 375,
+      "date": "2026-12-23",
+      "title": "Grand Reopening in Graz: Former City Adventure Center Returns as Kletterhalle Graz",
+      "summary": "The former City Adventure Center in Graz is reopening under new management as Kletterhalle Graz, with the relaunch set for Christmas Eve. The managing director is positioning the facility for a new era under the rebranded name.",
+      "url": "https://www.5min.at/graz/5202612221831/grosse-wiedereroeffnung-in-graz-am-heiligen-abend-ist-es-so-weit/",
+      "category": "Openings",
+      "region": "Austria",
+      "source": "5MIN.at",
+      "source_domain": "5min.at",
+      "lang": "de"
+    },
+    {
+      "id": 376,
+      "date": "2026-12-23",
+      "title": "New 400 m² Bouldering Gym Opens Near Nantes City Centre",
+      "summary": "A new bouldering gym featuring three adjustable incline walls has opened near central Nantes, created by the owners of the El Cap gym in Saint-Herblain. The 400 square metre facility is designed to be accessible to climbers of all levels.",
+      "url": "https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/video-400-m2-d-escalade-de-bloc-pres-du-centre-ville-de-nantes-decouvrez-la-nouvelle-salle-qui-vient-d-ouvrir-fc4246df-7da2-3b95-9018-c03d9690dd13",
+      "category": "Openings",
+      "region": "France",
+      "source": "Ouest-France",
+      "source_domain": "ouest-france.fr",
+      "lang": "fr"
+    },
+    {
+      "id": 377,
+      "date": "2026-12-23",
+      "title": "Itxassou's Departmental-Level Climbing Gym Hailed as a 'Great Success'",
+      "summary": "The only departmental-level climbing gym in the French Basque Country, located in Itxassou, is being celebrated as a notable success story. The facility has established itself as a key climbing venue for the wider Pays Basque region.",
+      "url": "https://www.sudouest.fr/pyrenees-atlantiques/itxassou/a-itxassou-la-tres-belle-reussite-de-la-seule-salle-d-escalade-de-niveau-departemental-du-pays-basque-31999155.php",
+      "category": "Industry",
+      "region": "France",
+      "source": "Sud Ouest",
+      "source_domain": "sudouest.fr",
+      "lang": "fr"
+    },
+    {
+      "id": 378,
+      "date": "2026-12-23",
+      "title": "Auxerre Multi-Sport Venue 'La Base' Combines Climbing, Padel and Five-a-Side Football",
+      "summary": "A new covered multi-sport complex called La Base has opened in Auxerre, housing a climbing gym alongside nine padel courts and two five-a-side football pitches. Early customer interest has reportedly been strong across all the facility's sports offerings.",
+      "url": "https://www.ici.fr/bourgogne-franche-comte/yonne-89/auxerre/de-l-escalade-du-padel-et-du-foot-a-cinq-reunis-dans-un-meme-lieu-couvert-a-auxerre-appele-la-base-9464682",
+      "category": "Openings",
+      "region": "France",
+      "source": "ici.fr",
+      "source_domain": "ici.fr",
+      "lang": "fr"
+    },
+    {
+      "id": 379,
+      "date": "2026-12-23",
+      "title": "Dortmund to Get New Bouldering Hall at Historic Phoenix West Site",
+      "summary": "An investor is planning a large bouldering gym at the historic Schalthaus 101 building on Dortmund's Phoenix West site, a location that has stood largely quiet for years. The project aims to turn the industrial heritage site into a new sporting highlight for the city.",
+      "url": "https://www.ruhr24.de/dortmund/dortmund-bekommt-neue-boulderhalle-an-historischem-ort-94651165.html",
+      "category": "Openings",
+      "region": "Germany",
+      "source": "RUHR24",
+      "source_domain": "ruhr24.de",
+      "lang": "de"
+    },
     {
       "id": 373,
       "date": "2026-12-22",
