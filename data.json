@@ -136,9 +136,58 @@
     "2026-12-20": "Two minor infrastructure stories from the German and French gym scenes today. In Hannover, a new sports campus extension has opened featuring what is billed as the region's largest climbing hall, alongside fitness and multi-sport facilities for Leibniz University. Meanwhile in France, a long-running intercommunal climbing gym has refreshed its safety mats as part of a maintenance upgrade. No major M&A, labor, or closure news was reported for the European gym sector today.",
     "2026-12-21": "A brief industry update today: a French municipal climbing gym has refreshed its safety flooring with new crash mats, a minor but notable facility upgrade for the decade-old venue. No other significant European climbing gym business stories were reported.",
     "2026-12-22": "Two European gym stories surfaced today: Austria's Graz is set to reopen its renovated Idlhofgasse climbing hall on December 24 as a festive gift to local climbers, while French outlet Vertige Media examines gear brand La Sportiva's growing engagement with the indoor gym market, touching on Geneva's Pan Structure underground gym and recent controversy at the Arkose chain. No major M&A, labor, or closure news was reported in the European climbing gym sector today.",
-    "2026-12-23": "Several European climbing gym openings and reopenings made headlines today. Austria sees Graz's former City Adventure Center reopen under new ownership as Kletterhalle Graz, timed for Christmas Eve. France continues its boulder gym boom with new facilities opening in Nantes and Auxerre (the latter combining climbing with padel and five-a-side football), plus a feature on a successful departmental-level climbing gym in the Basque Country. Meanwhile in Germany, an investor has unveiled plans for a major new bouldering hall at the historic Schalthaus 101 site in Dortmund's Phoenix West district."
+    "2026-12-23": "Several European climbing gym openings and reopenings made headlines today. Austria sees Graz's former City Adventure Center reopen under new ownership as Kletterhalle Graz, timed for Christmas Eve. France continues its boulder gym boom with new facilities opening in Nantes and Auxerre (the latter combining climbing with padel and five-a-side football), plus a feature on a successful departmental-level climbing gym in the Basque Country. Meanwhile in Germany, an investor has unveiled plans for a major new bouldering hall at the historic Schalthaus 101 site in Dortmund's Phoenix West district.",
+    "2026-12-24": "Today's European climbing gym news is centred on France and Germany. In Nantes, a new climbing venue called La Conserverie has opened featuring reportedly France's first tiltable training walls. Meanwhile in Brittany, a planned €3.3m renovation of a sports complex in Ille-et-Vilaine will include a new climbing wall. In Germany, Nuremberg's Bambule climbing gym has launched a senior-focused course programme, and a climbing club in Senftenberg has expanded into a larger dedicated climbing hall after years based out of a fitness club."
   },
   "stories": [
+    {
+      "id": 380,
+      "date": "2026-12-24",
+      "title": "Nuremberg's Bambule Climbing Gym Launches Courses for Seniors",
+      "summary": "The Bambule climbing gym in Nuremberg has started a dedicated programme of climbing courses for seniors from the greater Fürth/Erlangen/Nuremberg area. The initiative, described as a passion project, aims to show that age is no barrier to taking up climbing.",
+      "url": "https://www.nn.de/fuerth/alter-spielt-keine-rolle-hier-lernen-senioren-aus-nurnberg-furth-und-umgebung-klettern-1.15404553",
+      "category": "Industry",
+      "region": "Germany",
+      "source": "nn.de",
+      "source_domain": "nn.de",
+      "lang": "de"
+    },
+    {
+      "id": 381,
+      "date": "2026-12-24",
+      "title": "Climbing Club in Senftenberg Moves Into New Dedicated Climbing Hall",
+      "summary": "After 22 years training out of the Vital Fitness Club in Senftenberg, a local climbing club has outgrown its small climbing wall thanks to successful youth development work. The club now has a new, larger climbing hall of its own.",
+      "url": "https://www.radiolausitz.de/beitrag/hoch-hinaus-in-senftenberg-897045/",
+      "category": "Openings",
+      "region": "Germany",
+      "source": "Radio Lausitz",
+      "source_domain": "radiolausitz.de",
+      "lang": "de"
+    },
+    {
+      "id": 382,
+      "date": "2026-12-24",
+      "title": "La Conserverie Opens in Nantes With France's First Tiltable Training Walls",
+      "summary": "A new climbing gym called La Conserverie has opened in Nantes, run by the team behind existing climbing venue El [name cut off]. The gym features training walls that can be tilted up to a steep angle, described as a first for the Nantes region.",
+      "url": "https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/la-conserverie-une-nouvelle-salle-descalade-avec-des-murs-dentrainement-inclinables-une-premiere-a-nantes-2cc31096-fa30-11f1-bc35-f5b0b2963f67",
+      "category": "Openings",
+      "region": "France",
+      "source": "Ouest-France",
+      "source_domain": "ouest-france.fr",
+      "lang": "fr"
+    },
+    {
+      "id": 383,
+      "date": "2026-12-24",
+      "title": "€3.3m Sports Complex Renovation in Ille-et-Vilaine to Include New Climbing Wall",
+      "summary": "A sports complex in the Combourg area of Ille-et-Vilaine, Brittany, will undergo €3.3 million in renovations that include construction of a new climbing wall. The works, detailed by local authority CCBR, will also add a new access point for dance activities.",
+      "url": "https://actu.fr/bretagne/combourg_35085/plus-de-33-millions-de-travaux-en-ille-et-vilaine-ce-complexe-sportif-sera-renove-une-salle-descalade-est-prevue_65217175.html",
+      "category": "Openings",
+      "region": "France",
+      "source": "actu.fr",
+      "source_domain": "actu.fr",
+      "lang": "fr"
+    },
     {
       "id": 375,
       "date": "2026-12-23",
