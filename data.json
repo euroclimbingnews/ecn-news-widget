@@ -139,9 +139,22 @@
     "2026-12-23": "Several European climbing gym openings and reopenings made headlines today. Austria sees Graz's former City Adventure Center reopen under new ownership as Kletterhalle Graz, timed for Christmas Eve. France continues its boulder gym boom with new facilities opening in Nantes and Auxerre (the latter combining climbing with padel and five-a-side football), plus a feature on a successful departmental-level climbing gym in the Basque Country. Meanwhile in Germany, an investor has unveiled plans for a major new bouldering hall at the historic Schalthaus 101 site in Dortmund's Phoenix West district.",
     "2026-12-24": "Today's European climbing gym news is centred on France and Germany. In Nantes, a new climbing venue called La Conserverie has opened featuring reportedly France's first tiltable training walls. Meanwhile in Brittany, a planned €3.3m renovation of a sports complex in Ille-et-Vilaine will include a new climbing wall. In Germany, Nuremberg's Bambule climbing gym has launched a senior-focused course programme, and a climbing club in Senftenberg has expanded into a larger dedicated climbing hall after years based out of a fitness club.",
     "2026-12-25": "The only notable European gym industry story today comes from Belgium, where Mons-based climbing gym Face Nord was recognised with a Prix Mercure business award and announced it is building a dedicated new bouldering room, which will host the Belgian Cup on 1 March 2026. No other qualifying European or UK gym industry news was found among today's stories; several Austrian items were excluded as they were either generic facility listings or competition/athlete results rather than business news.",
-    "2026-12-27": "Two small but notable European stories today: an Austrian parish priest has reportedly converted his church into a climbing gym amid declining congregations, and in France's Pays de Retz region, a new padel and climbing complex has received planning approval after a lengthy two-year site search. Both signal continued diversification of indoor recreation spaces incorporating climbing facilities across Europe."
+    "2026-12-27": "Two small but notable European stories today: an Austrian parish priest has reportedly converted his church into a climbing gym amid declining congregations, and in France's Pays de Retz region, a new padel and climbing complex has received planning approval after a lengthy two-year site search. Both signal continued diversification of indoor recreation spaces incorporating climbing facilities across Europe.",
+    "2026-12-28": "A notable European gym opening story today: an Austrian parish priest has converted a church into a climbing gym, reflecting a broader trend of repurposing religious buildings amid declining church attendance in Austria. No other qualifying European or UK climbing gym industry news was found in today's feed — the remaining items were consumer listicles, directory listings, and unrelated social media content."
   },
   "stories": [
+    {
+      "id": 387,
+      "date": "2026-12-28",
+      "title": "Austrian Priest Converts Church into Climbing Gym",
+      "summary": "As church attendance declines in Austria, one parish priest has repurposed his church building into a climbing gym. The move reflects a wider trend of adapting underused religious spaces for community and recreational uses, including among non-religious visitors.",
+      "url": "https://x.com/DIEZEIT/status/2136886709673476146",
+      "category": "Openings",
+      "region": "Austria",
+      "source": "DIE ZEIT",
+      "source_domain": "x.com",
+      "lang": "de"
+    },
     {
       "id": 385,
       "date": "2026-12-27",
