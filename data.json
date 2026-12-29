@@ -140,9 +140,22 @@
     "2026-12-24": "Today's European climbing gym news is centred on France and Germany. In Nantes, a new climbing venue called La Conserverie has opened featuring reportedly France's first tiltable training walls. Meanwhile in Brittany, a planned €3.3m renovation of a sports complex in Ille-et-Vilaine will include a new climbing wall. In Germany, Nuremberg's Bambule climbing gym has launched a senior-focused course programme, and a climbing club in Senftenberg has expanded into a larger dedicated climbing hall after years based out of a fitness club.",
     "2026-12-25": "The only notable European gym industry story today comes from Belgium, where Mons-based climbing gym Face Nord was recognised with a Prix Mercure business award and announced it is building a dedicated new bouldering room, which will host the Belgian Cup on 1 March 2026. No other qualifying European or UK gym industry news was found among today's stories; several Austrian items were excluded as they were either generic facility listings or competition/athlete results rather than business news.",
     "2026-12-27": "Two small but notable European stories today: an Austrian parish priest has reportedly converted his church into a climbing gym amid declining congregations, and in France's Pays de Retz region, a new padel and climbing complex has received planning approval after a lengthy two-year site search. Both signal continued diversification of indoor recreation spaces incorporating climbing facilities across Europe.",
-    "2026-12-28": "A notable European gym opening story today: an Austrian parish priest has converted a church into a climbing gym, reflecting a broader trend of repurposing religious buildings amid declining church attendance in Austria. No other qualifying European or UK climbing gym industry news was found in today's feed — the remaining items were consumer listicles, directory listings, and unrelated social media content."
+    "2026-12-28": "A notable European gym opening story today: an Austrian parish priest has converted a church into a climbing gym, reflecting a broader trend of repurposing religious buildings amid declining church attendance in Austria. No other qualifying European or UK climbing gym industry news was found in today's feed — the remaining items were consumer listicles, directory listings, and unrelated social media content.",
+    "2026-12-29": "A new bouldering gym has opened in Nantes, France, expanding the French climbing gym market with a lifestyle-focused venue combining climbing, dining and social space. No other qualifying European gym industry stories were identified today, with several incoming items being generic venue directory listings or lifestyle guides rather than genuine industry news."
   },
   "stories": [
+    {
+      "id": 388,
+      "date": "2026-12-29",
+      "title": "New 400m² Bouldering Gym Opens Near Nantes City Centre",
+      "summary": "Vertical'Art has opened a new 400-square-metre bouldering facility close to the centre of Nantes, France. The venue positions itself as more than a climbing gym, featuring an on-site restaurant and bar to serve as a social and community hub.",
+      "url": "https://www.facebook.com/PresseOcean/posts/400-m2-descalade-de-bloc-pr%C3%A8s-du-centre-ville-de-nantes-d%C3%A9couvrez-la-nouvelle-sa/1805180744950777/",
+      "category": "Openings",
+      "region": "France",
+      "source": "Presse Ocean",
+      "source_domain": "facebook.com",
+      "lang": "fr"
+    },
     {
       "id": 387,
       "date": "2026-12-28",
