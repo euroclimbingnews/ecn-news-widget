@@ -141,9 +141,34 @@
     "2026-12-25": "The only notable European gym industry story today comes from Belgium, where Mons-based climbing gym Face Nord was recognised with a Prix Mercure business award and announced it is building a dedicated new bouldering room, which will host the Belgian Cup on 1 March 2026. No other qualifying European or UK gym industry news was found among today's stories; several Austrian items were excluded as they were either generic facility listings or competition/athlete results rather than business news.",
     "2026-12-27": "Two small but notable European stories today: an Austrian parish priest has reportedly converted his church into a climbing gym amid declining congregations, and in France's Pays de Retz region, a new padel and climbing complex has received planning approval after a lengthy two-year site search. Both signal continued diversification of indoor recreation spaces incorporating climbing facilities across Europe.",
     "2026-12-28": "A notable European gym opening story today: an Austrian parish priest has converted a church into a climbing gym, reflecting a broader trend of repurposing religious buildings amid declining church attendance in Austria. No other qualifying European or UK climbing gym industry news was found in today's feed — the remaining items were consumer listicles, directory listings, and unrelated social media content.",
-    "2026-12-29": "A new bouldering gym has opened in Nantes, France, expanding the French climbing gym market with a lifestyle-focused venue combining climbing, dining and social space. No other qualifying European gym industry stories were identified today, with several incoming items being generic venue directory listings or lifestyle guides rather than genuine industry news."
+    "2026-12-29": "A new bouldering gym has opened in Nantes, France, expanding the French climbing gym market with a lifestyle-focused venue combining climbing, dining and social space. No other qualifying European gym industry stories were identified today, with several incoming items being generic venue directory listings or lifestyle guides rather than genuine industry news.",
+    "2026-12-30": "Two French stories surfaced today relevant to the climbing gym industry. A legal advisory piece highlights a court ruling in favour of a climbing gym that successfully claimed compensation for operating losses caused by inadequate heating, underscoring contractor liability issues relevant to gym operators. Separately, Paris's Montparnasse district is set to welcome a new family-oriented climbing gym featuring fun walls as part of January 2027's sporting highlights."
   },
   "stories": [
+    {
+      "id": 389,
+      "date": "2026-12-30",
+      "title": "French Court Orders Compensation for Climbing Gym Over Heating Defects and Lost Revenue",
+      "summary": "A French legal firm's article details a case where a climbing gym successfully sued for damages after defective work left the facility too cold to operate properly. The Tribunal Judiciaire ruled in favour of the gym, awarding a financial provision to cover resulting operating losses, in a ruling dated 25 June 2026.",
+      "url": "https://kohenavocats.com/travaux-mal-faits-machines-defectueuses-bowling-karting-escape-game-salle-vr-refuser-payer-solde-indemniser-pertes-exploitation/",
+      "category": "Industry",
+      "region": "France",
+      "source": "Kohen Avocats",
+      "source_domain": "kohenavocats.com",
+      "lang": "fr"
+    },
+    {
+      "id": 390,
+      "date": "2026-12-30",
+      "title": "New Family Climbing Gym to Open in Paris's Montparnasse District",
+      "summary": "A new climbing gym featuring fun walls designed for families is set to open in the Montparnasse area of Paris, according to a roundup of January 2027 sporting events in the city. The venue aims to offer a playful and accessible climbing experience for all ages.",
+      "url": "https://www.sortiraparis.com/loisirs/sport/guides/353428-janvier-2027-a-paris-les-rendez-vous-sportifs-pour-bien-commencer-l-annee",
+      "category": "Openings",
+      "region": "France",
+      "source": "Sortiraparis",
+      "source_domain": "sortiraparis.com",
+      "lang": "fr"
+    },
     {
       "id": 388,
       "date": "2026-12-29",
