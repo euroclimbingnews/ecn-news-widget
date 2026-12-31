@@ -142,9 +142,34 @@
     "2026-12-27": "Two small but notable European stories today: an Austrian parish priest has reportedly converted his church into a climbing gym amid declining congregations, and in France's Pays de Retz region, a new padel and climbing complex has received planning approval after a lengthy two-year site search. Both signal continued diversification of indoor recreation spaces incorporating climbing facilities across Europe.",
     "2026-12-28": "A notable European gym opening story today: an Austrian parish priest has converted a church into a climbing gym, reflecting a broader trend of repurposing religious buildings amid declining church attendance in Austria. No other qualifying European or UK climbing gym industry news was found in today's feed — the remaining items were consumer listicles, directory listings, and unrelated social media content.",
     "2026-12-29": "A new bouldering gym has opened in Nantes, France, expanding the French climbing gym market with a lifestyle-focused venue combining climbing, dining and social space. No other qualifying European gym industry stories were identified today, with several incoming items being generic venue directory listings or lifestyle guides rather than genuine industry news.",
-    "2026-12-30": "Two French stories surfaced today relevant to the climbing gym industry. A legal advisory piece highlights a court ruling in favour of a climbing gym that successfully claimed compensation for operating losses caused by inadequate heating, underscoring contractor liability issues relevant to gym operators. Separately, Paris's Montparnasse district is set to welcome a new family-oriented climbing gym featuring fun walls as part of January 2027's sporting highlights."
+    "2026-12-30": "Two French stories surfaced today relevant to the climbing gym industry. A legal advisory piece highlights a court ruling in favour of a climbing gym that successfully claimed compensation for operating losses caused by inadequate heating, underscoring contractor liability issues relevant to gym operators. Separately, Paris's Montparnasse district is set to welcome a new family-oriented climbing gym featuring fun walls as part of January 2027's sporting highlights.",
+    "2026-12-31": "Two notable stories from the European gym sector today: a German climbing hall in Wesseling has announced a price increase effective January 2027, while in France, a new sports complex in Auxerre featuring a 600m² climbing wall is reporting strong early attendance, exceeding expectations with 250-300 daily visitors."
   },
   "stories": [
+    {
+      "id": 391,
+      "date": "2026-12-31",
+      "title": "Bronx Rock Climbing Gym Announces Price Increase for 2027",
+      "summary": "Bronx Rock Kletterhalle in Wesseling, Germany has announced it will slightly adjust its entry prices starting January 1, 2027. The gym informed members early via social media to allow time to prepare for the change.",
+      "url": "https://www.facebook.com/groups/wesseling.rhein/posts/10165266941525690/",
+      "category": "Industry",
+      "region": "Germany",
+      "source": "Facebook",
+      "source_domain": "facebook.com",
+      "lang": "de"
+    },
+    {
+      "id": 392,
+      "date": "2026-12-31",
+      "title": "New Auxerre Sports Complex's Climbing Wall Exceeds Attendance Expectations",
+      "summary": "A new sports complex in Auxerre, France, featuring a climbing wall spanning over 600 square meters, is drawing between 250 and 300 climbers daily. The facility's climbing hall has surpassed the operating team's initial attendance projections since opening.",
+      "url": "https://www.lyonne.fr/auxerre-89000/loisirs/la-salle-accueille-quotidiennement-entre-250-et-300-grimpeurs-le-nouveau-complexe-sportif-dauxerre-fait-deja-le-plein_15119176/",
+      "category": "Openings",
+      "region": "France",
+      "source": "L'Yonne Republicaine",
+      "source_domain": "lyonne.fr",
+      "lang": "fr"
+    },
     {
       "id": 389,
       "date": "2026-12-30",
