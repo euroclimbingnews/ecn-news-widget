@@ -143,9 +143,34 @@
     "2026-12-28": "A notable European gym opening story today: an Austrian parish priest has converted a church into a climbing gym, reflecting a broader trend of repurposing religious buildings amid declining church attendance in Austria. No other qualifying European or UK climbing gym industry news was found in today's feed — the remaining items were consumer listicles, directory listings, and unrelated social media content.",
     "2026-12-29": "A new bouldering gym has opened in Nantes, France, expanding the French climbing gym market with a lifestyle-focused venue combining climbing, dining and social space. No other qualifying European gym industry stories were identified today, with several incoming items being generic venue directory listings or lifestyle guides rather than genuine industry news.",
     "2026-12-30": "Two French stories surfaced today relevant to the climbing gym industry. A legal advisory piece highlights a court ruling in favour of a climbing gym that successfully claimed compensation for operating losses caused by inadequate heating, underscoring contractor liability issues relevant to gym operators. Separately, Paris's Montparnasse district is set to welcome a new family-oriented climbing gym featuring fun walls as part of January 2027's sporting highlights.",
-    "2026-12-31": "Two notable stories from the European gym sector today: a German climbing hall in Wesseling has announced a price increase effective January 2027, while in France, a new sports complex in Auxerre featuring a 600m² climbing wall is reporting strong early attendance, exceeding expectations with 250-300 daily visitors."
+    "2026-12-31": "Two notable stories from the European gym sector today: a German climbing hall in Wesseling has announced a price increase effective January 2027, while in France, a new sports complex in Auxerre featuring a 600m² climbing wall is reporting strong early attendance, exceeding expectations with 250-300 daily visitors.",
+    "2027-01-01": "A quiet start to the year for European gym openings, with Nantes welcoming a new bouldering venue and a German publication releasing its annual list of the world's best climbing and bouldering halls, featuring multiple German venues."
   },
   "stories": [
+    {
+      "id": 393,
+      "date": "2027-01-01",
+      "title": "Nantes: La Conserverie converts former industrial building into bouldering gym",
+      "summary": "Since the start of November, a new bouldering gym called La Conserverie has opened at 9 rue Nicolas-Appert in Nantes. It is the second such facility in the city, occupying a converted industrial building.",
+      "url": "https://infos-media-nantes.fr/nantes-la-conserverie-el-cap-escalade-bloc-rue-nicolas-appert/",
+      "category": "Openings",
+      "region": "France",
+      "source": "infos-media-nantes.fr",
+      "source_domain": "infos-media-nantes.fr",
+      "lang": "fr"
+    },
+    {
+      "id": 394,
+      "date": "2027-01-01",
+      "title": "ZENIT magazine publishes ranking of the 100 best climbing and bouldering gyms worldwide for 2026",
+      "summary": "German outdoor/lifestyle publication ZENIT has released its annual list of the top 100 climbing and bouldering gyms globally for 2026, featuring several German venues including a bouldering hall in Osnabrück and Boulderwelt München Ost. The ranking highlights notable facilities across the industry.",
+      "url": "https://worthajourney.com/de/kletterhallen-boulderhallen/zenit/",
+      "category": "Industry",
+      "region": "Germany",
+      "source": "worthajourney.com",
+      "source_domain": "worthajourney.com",
+      "lang": "de"
+    },
     {
       "id": 391,
       "date": "2026-12-31",
