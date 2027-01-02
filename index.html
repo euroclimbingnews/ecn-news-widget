@@ -26,13 +26,7 @@
     .briefing-text.expanded { max-height: 500px; }
     .briefing-toggle { font-family: 'DM Sans', sans-serif; font-size: 12px; color: #666; background: none; border: none; cursor: pointer; padding: 6px 0; font-weight: 600; letter-spacing: 0.5px; }
     .briefing-toggle:hover { color: #1a1a1a; }
-    .date-nav { padding: 14px 0 0; opacity: 0; animation: fadeIn 0.6s ease 0.2s forwards; }
-    .date-nav-row { display: flex; gap: 4px; flex-wrap: wrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding-bottom: 2px; }
-    .date-nav-row::-webkit-scrollbar { display: none; }
-    .date-btn { font-family: 'DM Sans', sans-serif; font-size: 12px; font-weight: 500; padding: 5px 12px; border: 1.5px solid transparent; border-radius: 20px; background: transparent; color: #555; cursor: pointer; transition: all 0.2s ease; white-space: nowrap; }
-    .date-btn:hover { color: #1a1a1a; }
-    .date-btn.active { font-weight: 700; border-color: #1a1a1a; background: #1a1a1a; color: #fff; }
-    .filters { padding: 10px 0; border-bottom: 1px solid #e0ddd8; opacity: 0; animation: fadeIn 0.6s ease 0.3s forwards; }
+    .filters { padding: 14px 0 10px; border-bottom: 1px solid #e0ddd8; opacity: 0; animation: fadeIn 0.6s ease 0.2s forwards; }
     .filter-row { display: flex; gap: 4px; flex-wrap: wrap; margin-bottom: 6px; }
     .filter-row:last-child { margin-bottom: 0; }
     .filter-btn { font-family: 'DM Sans', sans-serif; font-size: 11px; font-weight: 500; padding: 4px 10px; border: 1.5px solid transparent; border-radius: 20px; background: transparent; color: #777; cursor: pointer; transition: all 0.2s ease; }
@@ -41,9 +35,9 @@
     .story-count { font-family: 'DM Sans', sans-serif; font-size: 11px; color: #999; padding: 12px 0 4px; letter-spacing: 0.3px; }
     .date-heading { font-family: 'DM Sans', sans-serif; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: #999; padding: 20px 0 6px; border-bottom: 1px solid #EDECE8; }
     .date-heading:first-child { padding-top: 8px; }
-    .stories { padding-bottom: 40px; }
-    .story { display: grid; grid-template-columns: 1fr; padding: 18px 0; border-bottom: 1px solid #EDECE8; opacity: 0; transform: translateY(15px); }
-    .story.visible { animation: fadeIn 0.5s ease forwards; }
+    .stories { padding-bottom: 20px; }
+    .story { display: grid; grid-template-columns: 1fr; padding: 18px 0; border-bottom: 1px solid #EDECE8; opacity: 0; transform: translateY(15px); transition: opacity 0.5s ease, transform 0.5s ease; }
+    .story.visible { opacity: 1; transform: translateY(0); }
     .story-meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
     .category-tag { font-family: 'DM Sans', sans-serif; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; padding: 2px 7px; border-radius: 3px; border: 1px solid; }
     .category-tag[data-cat="M&A"] { color: #9D174D; background: #FDF2F8; border-color: #F9A8D4; }
@@ -71,6 +65,12 @@
     .loading { padding: 80px 0; text-align: center; font-family: 'DM Sans', sans-serif; color: #aaa; font-size: 13px; letter-spacing: 0.5px; }
     .loading::after { content: ''; display: block; width: 24px; height: 24px; margin: 16px auto 0; border: 2px solid #e0ddd8; border-top-color: #1a1a1a; border-radius: 50%; animation: spin 0.8s linear infinite; }
     .error-state { padding: 60px 0; text-align: center; font-family: 'DM Sans', sans-serif; color: #991B1B; font-size: 14px; }
+    .load-more-wrap { text-align: center; padding: 20px 0 10px; }
+    .load-more-btn { font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 600; padding: 10px 28px; border: 1.5px solid #1a1a1a; border-radius: 24px; background: #fff; color: #1a1a1a; cursor: pointer; transition: all 0.2s ease; letter-spacing: 0.3px; }
+    .load-more-btn:hover { background: #1a1a1a; color: #fff; }
+    .load-more-count { font-family: 'DM Sans', sans-serif; font-size: 11px; color: #bbb; margin-top: 6px; }
+    .end-of-archive { text-align: center; padding: 30px 0 10px; font-family: 'DM Sans', sans-serif; font-size: 11px; color: #ccc; letter-spacing: 1px; text-transform: uppercase; }
+    .end-of-archive::before, .end-of-archive::after { content: ' \2014\2014 '; }
     .footer { border-top: 2px solid #1a1a1a; padding: 14px 0 30px; display: flex; justify-content: space-between; align-items: center; font-family: 'DM Sans', sans-serif; font-size: 11px; color: #999; opacity: 0; animation: fadeIn 0.6s ease 0.8s forwards; }
     @keyframes fadeIn { to { opacity: 1; transform: translateY(0); } }
     @keyframes spin { to { transform: rotate(360deg); } }
@@ -92,13 +92,22 @@
   'use strict';
 
   var DATA_URL = './data.json';
+  var PAGE_SIZE = 20;
   var CATEGORIES = ['All', 'M&A', 'Openings', 'Closures', 'Labor', 'Industry'];
   var REGIONS = ['All Regions', 'UK', 'Germany', 'France', 'Nordics', 'Spain', 'Benelux', 'Italy', 'Switzerland', 'Austria', 'Europe'];
   var FAVICON_API = 'https://www.google.com/s2/favicons?sz=32&domain=';
   var EMBED_MODE = new URLSearchParams(window.location.search).get('embed') === 'true';
 
-  var state = { data: null, activeDate: 'latest', activeCategory: 'All', activeRegion: 'All Regions', searchQuery: '', briefingExpanded: false };
+  var state = {
+    data: null,
+    activeCategory: 'All',
+    activeRegion: 'All Regions',
+    searchQuery: '',
+    briefingExpanded: false,
+    visibleCount: PAGE_SIZE
+  };
   var widget = document.getElementById('ecn-widget');
+  var observer = null;
 
   async function loadData() {
     try {
@@ -133,9 +142,9 @@
 
   function getFiltered() {
     var q = state.searchQuery.toLowerCase().trim();
-    return state.data.stories.filter(function (s) {
-      return (state.activeDate === 'latest' || s.date === state.activeDate) &&
-        (state.activeCategory === 'All' || s.category === state.activeCategory) &&
+    var stories = state.data.stories.slice().sort(function (a, b) { return b.date.localeCompare(a.date); });
+    return stories.filter(function (s) {
+      return (state.activeCategory === 'All' || s.category === state.activeCategory) &&
         (state.activeRegion === 'All Regions' || s.region === state.activeRegion) &&
         (!q || s.title.toLowerCase().indexOf(q) !== -1 || s.summary.toLowerCase().indexOf(q) !== -1 || s.source.toLowerCase().indexOf(q) !== -1 || s.region.toLowerCase().indexOf(q) !== -1 || s.category.toLowerCase().indexOf(q) !== -1);
     });
@@ -148,26 +157,46 @@
     return { dates: groups, map: map };
   }
 
-  function getBriefing() {
+  function getLatestBriefing() {
     if (!state.data.briefings) return null;
-    if (state.activeDate !== 'latest') return state.data.briefings[state.activeDate] || null;
     var dates = getDates();
-    return dates.length > 0 ? state.data.briefings[dates[0]] || null : null;
-  }
-
-  function getBriefingDate() {
-    if (state.activeDate !== 'latest') return state.activeDate;
-    var dates = getDates();
-    return dates.length > 0 ? dates[0] : null;
+    for (var i = 0; i < dates.length; i++) {
+      if (state.data.briefings[dates[i]]) return { text: state.data.briefings[dates[i]], date: dates[i] };
+    }
+    return null;
   }
 
   function render() {
     var dates = getDates();
     var filtered = getFiltered();
-    var grouped = groupByDate(filtered);
-    var briefing = getBriefing();
+    var totalFiltered = filtered.length;
+    var visible = filtered.slice(0, state.visibleCount);
+    var grouped = groupByDate(visible);
+    var briefing = getLatestBriefing();
     var searching = state.searchQuery.trim().length > 0;
-    var si = 0;
+    var hasMore = state.visibleCount < totalFiltered;
+
+    var storiesHtml = '';
+    if (visible.length === 0) {
+      storiesHtml = '<div class="empty-state"><p>No stories found.</p>' + (searching ? '<p>Try a different search term.</p>' : '') + '</div>';
+    } else {
+      grouped.dates.forEach(function (dt) {
+        storiesHtml += '<div class="date-heading">' + escHtml(formatDateFull(dt)) + '</div>';
+        grouped.map[dt].forEach(function (story) {
+          var fav = FAVICON_API + encodeURIComponent(story.source_domain || '');
+          storiesHtml += '<article class="story">' +
+            '<div class="story-meta"><span class="category-tag" data-cat="' + escAttr(story.category) + '">' + escHtml(story.category) + '</span><span class="story-region">' + escHtml(story.region) + '</span>' +
+            (story.lang ? '<span class="translated-badge">Translated \u00b7 ' + escHtml(story.lang) + '</span>' : '') + '</div>' +
+            '<a class="story-headline-link" href="' + escAttr(story.url || '#') + '" target="_blank" rel="noopener"><h2>' + escHtml(story.title) + '</h2></a>' +
+            '<p class="story-summary">' + escHtml(story.summary) + '</p>' +
+            '<div class="story-footer"><a class="source-link" href="https://' + escAttr(story.source_domain || '') + '" target="_blank" rel="noopener">' +
+            (story.source_domain ? '<img class="source-icon" src="' + escAttr(fav) + '" alt="" onerror="this.style.display=\'none\'">' : '') +
+            '<span class="source-name">' + escHtml(story.source) + '</span></a>' +
+            (story.url ? '<a class="read-original" href="' + escAttr(story.url) + '" target="_blank" rel="noopener">Read original</a>' : '') +
+            '</div></article>';
+        });
+      });
+    }
 
     widget.innerHTML =
       (EMBED_MODE ? '' :
@@ -176,11 +205,7 @@
       '<div class="search-bar"><input type="text" class="search-input" id="search-input" placeholder="Search stories, sources, regions\u2026" value="' + escAttr(state.searchQuery) + '"></div>' +
 
       (briefing && !searching ?
-        '<section class="briefing"><span class="briefing-label">Daily Briefing \u00b7 ' + escHtml(formatDate(getBriefingDate())) + '</span><p class="briefing-text ' + (state.briefingExpanded ? 'expanded' : '') + '">' + escHtml(briefing) + '</p><button class="briefing-toggle" id="briefing-toggle">' + (state.briefingExpanded ? 'Show less \u2191' : 'Read more \u2193') + '</button></section>' : '') +
-
-      '<nav class="date-nav"><div class="date-nav-row"><button class="date-btn ' + (state.activeDate === 'latest' ? 'active' : '') + '" data-date="latest">Latest</button>' +
-      dates.map(function (dt) { return '<button class="date-btn ' + (state.activeDate === dt ? 'active' : '') + '" data-date="' + escAttr(dt) + '">' + escHtml(formatDate(dt)) + '</button>'; }).join('') +
-      '</div></nav>' +
+        '<section class="briefing"><span class="briefing-label">Daily Briefing \u00b7 ' + escHtml(formatDate(briefing.date)) + '</span><p class="briefing-text ' + (state.briefingExpanded ? 'expanded' : '') + '">' + escHtml(briefing.text) + '</p><button class="briefing-toggle" id="briefing-toggle">' + (state.briefingExpanded ? 'Show less \u2191' : 'Read more \u2193') + '</button></section>' : '') +
 
       '<nav class="filters"><div class="filter-row">' +
       CATEGORIES.map(function (c) { return '<button class="filter-btn ' + (state.activeCategory === c ? 'active' : '') + '" data-category="' + escAttr(c) + '">' + c + '</button>'; }).join('') +
@@ -188,41 +213,48 @@
       REGIONS.map(function (r) { return '<button class="filter-btn ' + (state.activeRegion === r ? 'active' : '') + '" data-region="' + escAttr(r) + '">' + r + '</button>'; }).join('') +
       '</div></nav>' +
 
-      '<div class="story-count">' + filtered.length + ' ' + (filtered.length === 1 ? 'story' : 'stories') +
-      (searching ? ' matching "' + escHtml(state.searchQuery.trim()) + '"' : (state.activeCategory !== 'All' || state.activeRegion !== 'All Regions' ? ' matching filters' : '')) + '</div>' +
+      '<div class="story-count">' + totalFiltered + ' ' + (totalFiltered === 1 ? 'story' : 'stories') +
+      (searching ? ' matching \u201c' + escHtml(state.searchQuery.trim()) + '\u201d' : (state.activeCategory !== 'All' || state.activeRegion !== 'All Regions' ? ' matching filters' : ' in archive')) + '</div>' +
 
-      '<div class="stories">' +
-      (filtered.length === 0 ? '<div class="empty-state"><p>No stories found.</p>' + (searching ? '<p>Try a different search term.</p>' : '') + '</div>' :
-        grouped.dates.map(function (dt) {
-          var hdr = state.activeDate === 'latest' && !searching && grouped.dates.length > 1 ? '<div class="date-heading">' + escHtml(formatDateFull(dt)) + '</div>' : '';
-          return hdr + grouped.map[dt].map(function (story) {
-            var i = si++;
-            var fav = FAVICON_API + encodeURIComponent(story.source_domain || '');
-            return '<article class="story" style="animation-delay:' + (0.35 + i * 0.06) + 's" data-visible>' +
-              '<div class="story-meta"><span class="category-tag" data-cat="' + escAttr(story.category) + '">' + escHtml(story.category) + '</span><span class="story-region">' + escHtml(story.region) + '</span>' +
-              (story.lang ? '<span class="translated-badge">Translated \u00b7 ' + escHtml(story.lang) + '</span>' : '') + '</div>' +
-              '<a class="story-headline-link" href="' + escAttr(story.url || '#') + '" target="_blank" rel="noopener"><h2>' + escHtml(story.title) + '</h2></a>' +
-              '<p class="story-summary">' + escHtml(story.summary) + '</p>' +
-              '<div class="story-footer"><a class="source-link" href="https://' + escAttr(story.source_domain || '') + '" target="_blank" rel="noopener">' +
-              (story.source_domain ? '<img class="source-icon" src="' + escAttr(fav) + '" alt="" onerror="this.style.display=\'none\'">' : '') +
-              '<span class="source-name">' + escHtml(story.source) + '</span></a>' +
-              (story.url ? '<a class="read-original" href="' + escAttr(story.url) + '" target="_blank" rel="noopener">Read original</a>' : '') +
-              '</div></article>';
-          }).join('');
-        }).join('')) +
-      '</div>' +
+      '<div class="stories">' + storiesHtml + '</div>' +
+
+      (hasMore ?
+        '<div class="load-more-wrap"><button class="load-more-btn" id="load-more">Load more</button><div class="load-more-count">Showing ' + visible.length + ' of ' + totalFiltered + '</div></div>' :
+        (visible.length > 0 ? '<div class="end-of-archive">End of archive</div>' : '')) +
 
       (EMBED_MODE ? '' :
-      '<footer class="footer"><span>\u00a9 Euro Climbing News ' + new Date().getFullYear() + '</span><span>' + filtered.length + ' stories in archive \u00b7 Updated daily</span></footer>');
+      '<footer class="footer"><span>\u00a9 Euro Climbing News ' + new Date().getFullYear() + '</span><span>' + totalFiltered + ' stories in archive \u00b7 Updated daily</span></footer>');
 
     bindEvents();
-    widget.querySelectorAll('.story[data-visible]').forEach(function (el) { el.classList.add('visible'); });
+    observeStories();
+  }
+
+  function observeStories() {
+    if (observer) observer.disconnect();
+    if (!('IntersectionObserver' in window)) {
+      widget.querySelectorAll('.story').forEach(function (el) { el.classList.add('visible'); });
+      return;
+    }
+    observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px 60px 0px', threshold: 0.1 });
+
+    widget.querySelectorAll('.story:not(.visible)').forEach(function (el) {
+      observer.observe(el);
+    });
   }
 
   function bindEvents() {
     var si = document.getElementById('search-input');
     if (si) si.addEventListener('input', debounce(function (e) {
-      state.searchQuery = e.target.value; render();
+      state.searchQuery = e.target.value;
+      state.visibleCount = PAGE_SIZE;
+      render();
       var n = document.getElementById('search-input');
       if (n) { n.focus(); n.setSelectionRange(n.value.length, n.value.length); }
     }, 200));
@@ -230,9 +262,23 @@
     var bt = document.getElementById('briefing-toggle');
     if (bt) bt.addEventListener('click', function () { state.briefingExpanded = !state.briefingExpanded; render(); });
 
-    widget.querySelectorAll('[data-date]').forEach(function (b) { b.addEventListener('click', function () { state.activeDate = this.dataset.date; state.briefingExpanded = false; render(); }); });
-    widget.querySelectorAll('[data-category]').forEach(function (b) { b.addEventListener('click', function () { state.activeCategory = this.dataset.category; render(); }); });
-    widget.querySelectorAll('[data-region]').forEach(function (b) { b.addEventListener('click', function () { state.activeRegion = this.dataset.region; render(); }); });
+    var lm = document.getElementById('load-more');
+    if (lm) lm.addEventListener('click', function () { state.visibleCount += PAGE_SIZE; render(); });
+
+    widget.querySelectorAll('[data-category]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        state.activeCategory = this.dataset.category;
+        state.visibleCount = PAGE_SIZE;
+        render();
+      });
+    });
+    widget.querySelectorAll('[data-region]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        state.activeRegion = this.dataset.region;
+        state.visibleCount = PAGE_SIZE;
+        render();
+      });
+    });
   }
 
   function escHtml(s) { var e = document.createElement('span'); e.textContent = s || ''; return e.innerHTML; }
