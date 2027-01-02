@@ -144,9 +144,22 @@
     "2026-12-29": "A new bouldering gym has opened in Nantes, France, expanding the French climbing gym market with a lifestyle-focused venue combining climbing, dining and social space. No other qualifying European gym industry stories were identified today, with several incoming items being generic venue directory listings or lifestyle guides rather than genuine industry news.",
     "2026-12-30": "Two French stories surfaced today relevant to the climbing gym industry. A legal advisory piece highlights a court ruling in favour of a climbing gym that successfully claimed compensation for operating losses caused by inadequate heating, underscoring contractor liability issues relevant to gym operators. Separately, Paris's Montparnasse district is set to welcome a new family-oriented climbing gym featuring fun walls as part of January 2027's sporting highlights.",
     "2026-12-31": "Two notable stories from the European gym sector today: a German climbing hall in Wesseling has announced a price increase effective January 2027, while in France, a new sports complex in Auxerre featuring a 600m² climbing wall is reporting strong early attendance, exceeding expectations with 250-300 daily visitors.",
-    "2027-01-01": "A quiet start to the year for European gym openings, with Nantes welcoming a new bouldering venue and a German publication releasing its annual list of the world's best climbing and bouldering halls, featuring multiple German venues."
+    "2027-01-01": "A quiet start to the year for European gym openings, with Nantes welcoming a new bouldering venue and a German publication releasing its annual list of the world's best climbing and bouldering halls, featuring multiple German venues.",
+    "2027-01-02": "A quiet start to the year for European climbing gym news. The standout story is from Paris, where five climbing gyms are hosting open-house days throughout January 2027, offering free entry to attract new members at the start of the year."
   },
   "stories": [
+    {
+      "id": 395,
+      "date": "2027-01-02",
+      "title": "Climbing in Paris: Five Open-House Days in January 2027",
+      "summary": "Five Parisian climbing gyms, including Bastille, will offer free entry days spread across January 2027 to attract new climbers. The initiative lets visitors try different facilities and pricing models before committing to membership.",
+      "url": "https://laclepublique.fr/paris/articles/2026/2026-12-29-escalade-portes-ouvertes/",
+      "category": "Industry",
+      "region": "France",
+      "source": "La Clé Publique",
+      "source_domain": "laclepublique.fr",
+      "lang": "fr"
+    },
     {
       "id": 393,
       "date": "2027-01-01",
